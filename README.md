@@ -1,4 +1,4 @@
-## Main Working projects
+## Main Working Projects
 
 [git-repos-manager](https://github.com/SergeyDarn/git-repos-manager) - Easily manage a list of git repositories without pain of git submodules (go)<br>
 [configs-manager](https://github.com/SergeyDarn/configs-manager) - Manage all your configuration files and folders in one place (go)<br>
