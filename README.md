@@ -19,7 +19,7 @@
 
 ## Other
 
-[go-utils](https://github.com/SergeyDarn/go-utils) - my collection of convenient go utils 
+[go-utils](https://github.com/SergeyDarn/go-utils) - my collection of convenient go utils<br>
 [tg-channel-stats](https://github.com/SergeyDarn/tg-channel-stats) - Get how popular your telegram posts are (parse your channel's exported json) (go)<br>
 [yt-current-song](https://github.com/SergeyDarn/yt-current-song) - Get current playing song from Youtube Music Desktop app (cli, server) (go)<br>
 [bluetooth-keyboard-checker](https://github.com/SergeyDarn/bluetooth-keyboard-checker) - Dead simple cli that perpetually logs if bluetooth keyboard is connected (go)<br>
