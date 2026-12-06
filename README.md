@@ -6,7 +6,7 @@
 
 
 
-## Configs
+## My Configs
 
 [configs](https://github.com/SergeyDarn/configs) - Most of my configuration files<br>
 [clean-nvim-config](https://github.com/SergeyDarn/clean-nvim-config) - My Neovim config I use daily<br>
